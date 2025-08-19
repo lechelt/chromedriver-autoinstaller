@@ -1,0 +1,23 @@
+{
+  "name": "chromedriver-autoinstaller",
+  "version": "1.0.0",
+  "description": "Autoinstaller for ChromeDriver",
+  "homepage": "https://github.com/lechelt/chromedriver-autoinstaller#readme",
+  "bugs": {
+    "url": "https://github.com/lechelt/chromedriver-autoinstaller/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lechelt/chromedriver-autoinstaller.git"
+  },
+  "license": "ISC",
+  "author": "René Lechelt",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1"
+  }
+}
